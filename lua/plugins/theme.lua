@@ -6,21 +6,23 @@ return {
         vim.cmd.colorscheme('nocte')
 
         -- Custom colors 
-        vim.api.nvim_set_hl(0, 'Directory', { ctermfg = 6 })
+        vim.api.nvim_set_hl(0, 'Directory', { ctermfg = 5 })
         vim.api.nvim_set_hl(0, 'Folded', { ctermfg = 15, ctermbg = 5 })
         vim.api.nvim_set_hl(0, 'TabLineSel', { ctermfg = 15, ctermbg = 5 })
         vim.api.nvim_set_hl(0, 'CursorLine', { ctermfg = 15, ctermbg = 5 })
-        vim.api.nvim_set_hl(0, 'ColorColumn', { ctermfg = 15, ctermbg = 3 })
-        vim.api.nvim_set_hl(0, 'Type', { ctermfg = 11 })
-        vim.api.nvim_set_hl(0, 'Statement', { ctermfg = 14 })
-        vim.api.nvim_set_hl(0, 'LineNr', { ctermfg = 13 })
+        vim.api.nvim_set_hl(0, 'ColorColumn', { ctermfg = 15, ctermbg = 11 })
+        vim.api.nvim_set_hl(0, 'Type', { ctermfg = 3 })
+        vim.api.nvim_set_hl(0, 'Statement', { ctermfg = 6 })
+        vim.api.nvim_set_hl(0, 'LineNr', { ctermfg = 7 })
         vim.api.nvim_set_hl(0, 'Boolean', { ctermfg = 10 })
         vim.api.nvim_set_hl(0, 'Function', { ctermfg = 6 })
         vim.api.nvim_set_hl(0, 'Number', { ctermfg = 10 })
-        vim.api.nvim_set_hl(0, 'Pmenu', { ctermfg = 15 })
-        vim.api.nvim_set_hl(0, 'PmenuSel', { ctermfg = 15, ctermbg = 5 })
-        vim.api.nvim_set_hl(0, 'VertSplit', { })
+        vim.api.nvim_set_hl(0, 'Pmenu', { ctermfg = 0 }) -- options menu
+        vim.api.nvim_set_hl(0, 'PmenuSel', { ctermfg = 15, ctermbg = 5 }) -- options menu selected
+        vim.api.nvim_set_hl(0, 'Visual', { ctermfg = 15, ctermbg = 8 })
+        vim.api.nvim_set_hl(0, 'IncSearch', { ctermfg = 15, ctermbg = 8 })
+        vim.api.nvim_set_hl(0, 'Normal', { ctermfg = 0 })
 
-        vim.api.nvim_set_hl(0, 'TelescopeSelection', { ctermfg = 15, ctermbg = 5 })
+        vim.api.nvim_set_hl(0, 'TelescopeSelection', { ctermfg = 15 , ctermbg = 5 })
     end,
 }

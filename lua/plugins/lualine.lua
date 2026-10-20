@@ -8,29 +8,29 @@ return {
 				component_separators = { left = " ", right = " " },
 				theme = {
 					normal = {
-						a = { bg = 4, fg = 15, gui = "bold" },
-						b = { bg = 4, fg = 15 },
-						c = { bg = 14, fg = 8 },
+						a = { bg = 6, fg = 15, gui = "bold" },
+						b = { bg = 6, fg = 15 },
+						c = { bg = 7, fg = 15 },
 					},
 					insert = {
 						a = { bg = 2, fg = 15, gui = "bold" },
 						b = { bg = 2, fg = 15 },
-						c = { bg = 14, fg = 8 },
+						c = { bg = 7, fg = 15 },
 					},
 					visual = {
 						a = { bg = 3, fg = 15, gui = "bold" },
 						b = { bg = 3, fg = 15 },
-						c = { bg = 14, fg = 8 },
+						c = { bg = 7, fg = 15 },
 					},
 					replace = {
 						a = { bg = 3, fg = 15, gui = "bold" },
 						b = { bg = 3, fg = 15 },
-						c = { bg = 14, fg = 8 },
+						c = { bg = 7, fg = 15 },
 					},
 					command = {
 						a = { bg = 5, fg = 15, gui = "bold" },
 						b = { bg = 5, fg = 15 },
-						c = { bg = 14, fg = 8 },
+						c = { bg = 7, fg = 15 },
 					},
 					inactive = {
 						a = { bg = 0, fg = 15, gui = "bold" },
