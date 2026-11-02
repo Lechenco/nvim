@@ -36,4 +36,22 @@ return {
         t({"", "---", ""}),
         i(2)
     }),
+    s({  trig = "fmcard",
+      desc = "Front Matter card with tags",
+      regTrig = false,
+      priority = 1,
+    }, {
+        t({"---"}),
+        t({"", "type: "}), i(1, "Type"),
+        t({"", "tags: "}), i(2, "tag1, tag2"),
+        t({"", "---", ""}),
+        i(3)
+    }),
+    s({  trig = "today",
+      desc = "Format Today's date",
+      regTrig = false,
+      priority = 1,
+    }, {
+       t(os.date("%a, %d %b %Y")), i(1)
+    }),
 }

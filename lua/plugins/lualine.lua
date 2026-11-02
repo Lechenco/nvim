@@ -10,27 +10,27 @@ return {
 					normal = {
 						a = { bg = 6, fg = 15, gui = "bold" },
 						b = { bg = 6, fg = 15 },
-						c = { bg = 7, fg = 15 },
+						c = { bg = 15, fg = 8 },
 					},
 					insert = {
 						a = { bg = 2, fg = 15, gui = "bold" },
 						b = { bg = 2, fg = 15 },
-						c = { bg = 7, fg = 15 },
+						c = { bg = 15, fg = 8 },
 					},
 					visual = {
 						a = { bg = 3, fg = 15, gui = "bold" },
 						b = { bg = 3, fg = 15 },
-						c = { bg = 7, fg = 15 },
+						c = { bg = 15, fg = 8 },
 					},
 					replace = {
 						a = { bg = 3, fg = 15, gui = "bold" },
 						b = { bg = 3, fg = 15 },
-						c = { bg = 7, fg = 15 },
+						c = { bg = 15, fg = 8 },
 					},
 					command = {
 						a = { bg = 5, fg = 15, gui = "bold" },
 						b = { bg = 5, fg = 15 },
-						c = { bg = 7, fg = 15 },
+						c = { bg = 15, fg = 8 },
 					},
 					inactive = {
 						a = { bg = 0, fg = 15, gui = "bold" },

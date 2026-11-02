@@ -22,7 +22,12 @@ return {
         vim.api.nvim_set_hl(0, 'Visual', { ctermfg = 15, ctermbg = 8 })
         vim.api.nvim_set_hl(0, 'IncSearch', { ctermfg = 15, ctermbg = 8 })
         vim.api.nvim_set_hl(0, 'Normal', { ctermfg = 0 })
+        vim.api.nvim_set_hl(0, 'Identifier', { ctermfg = 8 })
 
         vim.api.nvim_set_hl(0, 'TelescopeSelection', { ctermfg = 15 , ctermbg = 5 })
+
+        -- Render Markdwon --
+        vim.api.nvim_set_hl(0, 'RenderMarkdownH1Bg', { ctermbg = 15, ctermfg = 3 })
+        vim.api.nvim_set_hl(0, 'RenderMarkdownCode', { ctermbg = 15 })
     end,
 }
