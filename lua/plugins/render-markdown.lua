@@ -9,7 +9,8 @@ return {
     config = function ()
         require('render-markdown').setup({
             heading = {
-                icons = { '▶ ', '▷ ', '▸ ', '▹ ', '▹ ', '▹ ' },
+                position = 'inline',
+                icons = { '· ', '⁚ ', '⁝ ', '⁘ ', '⁙ ', '_ ' },
                 backgrounds = {
                     'RenderMarkdownH1Bg',
                     'RenderMarkdownH1Bg',

@@ -48,3 +48,9 @@ vim.keymap.set("n", "<leader>gt", "<cmd> :LookThisTag<CR>", { desc = "Search Tag
 -- Terminal
 vim.keymap.set("t", "<C-\\>", "<C-\\><C-n>", {desc = "Exit from terminal mode" })
 vim.keymap.set("n", "<C-t>", "<cmd> :split <CR> :resize 20 <CR> :terminal<CR>", {desc = "Open new terminal buffer" })
+
+-- Line Wrap
+vim.keymap.set("n", "<leader>ww", function()
+  vim.wo.wrap = not vim.wo.wrap
+  vim.wo.linebreak = vim.wo.wrap
+end, { desc = "Toggle line wrap" })   
