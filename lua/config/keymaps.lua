@@ -12,11 +12,15 @@ vim.keymap.set("n", "<C-c>", ":nohl<CR>", { desc = "Clear search highlighting", 
 vim.keymap.set("n", "n", "nzzzv", { desc = "Next search result cursor centered" })
 vim.keymap.set("n", "N", "Nzzzv", { desc = "Previous search result cursor centered" })
 
--- Join lines
+-- Join / Break lines
 vim.keymap.set("n", "J", "mzJ`z", { desc = "Join lines without moving cursor" })
+vim.keymap.set('n', '<leader>b', function()
+    vim.api.nvim_put({'', ''}, "c", true, false)
+    end, { silent = true, noremap = true, desc = "Break lines without moving cursor"})
 
 -- Insert mode
 vim.keymap.set("i", "<C-BS>", "<C-W>", { desc = "Delete word backward" })
+vim.keymap.set("i", "<C-Del>", "<C-o>dw", { desc = "Delete word foward" })
 vim.keymap.set("i", "<C-H>", "<C-W>", { desc = "Delete word backward" })
 
 -- Movements

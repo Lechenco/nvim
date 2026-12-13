@@ -23,7 +23,7 @@ return {
 			},
 			signs_staged_enable = true,
 			signcolumn = true, -- Toggle with `:Gitsigns toggle_signs`
-			numhl = false, -- Toggle with `:Gitsigns toggle_numhl`
+			numhl = true, -- Toggle with `:Gitsigns toggle_numhl`
 			linehl = false, -- Toggle with `:Gitsigns toggle_linehl`
 			word_diff = false, -- Toggle with `:Gitsigns toggle_word_diff`
 			watch_gitdir = {
@@ -35,7 +35,7 @@ return {
 			current_line_blame_opts = {
 				virt_text = true,
 				virt_text_pos = "eol", -- 'eol' | 'overlay' | 'right_align'
-				delay = 1000,
+				delay = 500,
 				ignore_whitespace = false,
 				virt_text_priority = 100,
 				use_focus = true,
@@ -54,5 +54,13 @@ return {
 				col = 1,
 			},
 		})
+
+		vim.keymap.set("n", "<leader>gb", "<cmd>Gitsigns toggle_current_line_blame <cr>", {})
+		vim.keymap.set("n", "<leader>gr", "<cmd>Gitsigns reset_hunk <cr>", {})
+		vim.keymap.set("n", "<leader>gh", function()
+                gitsigns.toggle_word_diff()
+                gitsigns.toggle_linehl()
+            end, {})
+		vim.keymap.set("n", "<leader>gd", "<cmd>Gitsigns diff <cr>", {})
 	end,
 }

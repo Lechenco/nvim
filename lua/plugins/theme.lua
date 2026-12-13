@@ -23,11 +23,19 @@ return {
         vim.api.nvim_set_hl(0, 'IncSearch', { ctermfg = 15, ctermbg = 8 })
         vim.api.nvim_set_hl(0, 'Normal', { ctermfg = 0 })
         vim.api.nvim_set_hl(0, 'Identifier', { ctermfg = 8 })
+        vim.api.nvim_set_hl(0, 'VertSplit', { link = 'NonText' })
 
         vim.api.nvim_set_hl(0, 'TelescopeSelection', { ctermfg = 15 , ctermbg = 5 })
 
         -- Render Markdwon --
         vim.api.nvim_set_hl(0, 'RenderMarkdownH1Bg', { ctermbg = 15, ctermfg = 3 })
         vim.api.nvim_set_hl(0, 'RenderMarkdownCode', { ctermbg = 15 })
+
+
+        -- GitSigns --
+        vim.api.nvim_set_hl(0, 'DiffAdd', { ctermbg = 10, ctermfg = 15 })
+        vim.api.nvim_set_hl(0, 'DiffChange', { ctermbg = 11, ctermfg = 15 })
+        vim.api.nvim_set_hl(0, 'DiffDelete', { ctermbg = 9, ctermfg = 15 })
+        vim.api.nvim_set_hl(0, 'DiffText', { ctermbg = 11, ctermfg = 15 })
     end,
 }
